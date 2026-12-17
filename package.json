@@ -1,0 +1,15 @@
+{
+  "name": "hr-pro-suite",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Enterprise HR, Biometric Attendance, Payroll & Communications Suite",
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c cyan,green \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix client run build",
+    "start": "node server/src/index.js",
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
